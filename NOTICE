@@ -1,0 +1,10 @@
+SWE311 Lab Exercise 1.1
+
+This project is licensed under the Apache License, Version 2.0.
+
+The project uses the following third-party open-source dependencies:
+- Express
+- Lodash
+- MySQL2
+
+Each dependency remains subject to its respective licence terms and copyright notices.
