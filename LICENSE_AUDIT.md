@@ -120,7 +120,7 @@ SPDX identifiers, license files and proper attribution notices improve license i
 
 Repository Name: swe311-lab01
 
-GitHub Repository URL: TO BE ADDED AFTER PUSHING THE PROJECT.
+GitHub Repository URL: https://github.com/MoTaC1/sweng-futmswe311-w1-open-source-ecosystems-licensing-653.
 
 ### 11. SPDX Verification
 
